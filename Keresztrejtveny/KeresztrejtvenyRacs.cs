@@ -34,6 +34,27 @@ namespace Keresztrejtveny
             }
         }
 
+        public void KiirRacs()
+        {
+            for (int sorIndex = 0; sorIndex < SorokDb; sorIndex++)
+            {
+                Console.Write("\t");
+                for (int oszlopIndex = 0; oszlopIndex < OszlopokDb; oszlopIndex++)
+                {
+                    if (Racs[sorIndex, oszlopIndex] == '-')
+                    {
+                        Console.Write("[]");
+                    }
+                    else
+                    {
+                        Console.Write("##");
+                    }
+                    
+                }
+                Console.WriteLine();
+            }
+        }
+
         public KeresztrejtvenyRacs(string forras)
         {
             this.Adatsorok = new List<string>();
