@@ -10,6 +10,7 @@
             Console.WriteLine($"\tOszlopok száma: {r1.OszlopokDb}");
             Console.WriteLine("6. feladat:");
             r1.KiirRacs();
+            Console.WriteLine($"7. feladat: A leghosszabb függ.: {r1.Leghosszabb()}");
         }
     }
 }

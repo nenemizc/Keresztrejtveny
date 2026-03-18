@@ -55,6 +55,35 @@ namespace Keresztrejtveny
             }
         }
 
+        public int Leghosszabb()
+        {
+            int maxHossz = 0;
+
+            for (int oszlopIndex = 0; oszlopIndex < OszlopokDb; oszlopIndex++)
+            {
+                int aktualisHossz = 0;
+
+                for (int sorIndex = 0; sorIndex < SorokDb; sorIndex++)
+                {
+                    if (Racs[sorIndex, oszlopIndex] == '-')
+                    {
+                        aktualisHossz++;
+
+                        if (aktualisHossz > maxHossz)
+                        {
+                            maxHossz = aktualisHossz;
+                        }
+                    }
+                    else
+                    {
+                        aktualisHossz = 0;
+                    }
+                }
+            }
+
+            return maxHossz;
+        }
+
         public KeresztrejtvenyRacs(string forras)
         {
             this.Adatsorok = new List<string>();
